@@ -1,0 +1,43 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f4f4;
+  text-align:center;
+}
+
+h1{
+  margin:20px 0;
+}
+
+.table{
+  display:grid;
+  grid-template-columns: repeat(18, 55px);
+  gap:6px;
+  justify-content:center;
+}
+
+.element,.empty{
+  width:55px;
+  height:55px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  border-radius:8px;
+  color:#fff;
+}
+
+.empty{background:transparent;}
+
+.alkali{background:#f4b400;}
+.alkaline{background:#4285f4;}
+.transition{background:#00acc1;}
+.metal{background:#ff7043;}
+.metalloid{background:#66bb6a;}
+.nonmetal{background:#43a047;}
+.halogen{background:#e53935;}
+.noble{background:#8e24aa;}
+.lanth{background:#9e9e9e;}
+.actin{background:#6d4c41;}
+
+.span2{grid-column: span 2;}
+.span16{grid-column: span 16;}
